@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://libzip.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "libzip",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libzip"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.11.4-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "dc0e023c290dcfaddce6a9acb15fdb2ff0761dff76d2c344cb377f7cb6c1913f"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "b4c9092dbf1e3cfb3843b52be93a046811d9ec52b430dc132ae6449fd4ecd1cf"
+        }
+      ],
+      "purl": "pkg:rpm/libzip@1.11.4-1",
+      "type": "library",
+      "version": "1.11.4-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8a247f57d1e3e6f6d11413b12a6f28a9d388de110adc0ec608d893180ed7097b"
+        }
+      ],
+      "name": "libzip-1.11.4.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://libzip.org/download/libzip-1.11.4.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libzip-1.11.4.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://libzip.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "libzip",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libzip"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.11.4-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "dc0e023c290dcfaddce6a9acb15fdb2ff0761dff76d2c344cb377f7cb6c1913f"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "b4c9092dbf1e3cfb3843b52be93a046811d9ec52b430dc132ae6449fd4ecd1cf"
+        }
+      ],
+      "purl": "pkg:rpm/libzip@1.11.4-1",
+      "type": "library",
+      "version": "1.11.4-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

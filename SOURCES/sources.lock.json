@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "libzip-1.11.4.tar.xz",
+      "gost12": "c44d8ebcdf3bcce6e0de90a262cf318ed6e30c566171dc41e8d6f779d3f08055",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libzip-1.11.4.tar.xz",
+      "remote_url": "https://libzip.org/download/libzip-1.11.4.tar.xz",
+      "sha256": "8a247f57d1e3e6f6d11413b12a6f28a9d388de110adc0ec608d893180ed7097b",
+      "size": 793340,
+      "token": "https://libzip.org/download/libzip-1.11.4.tar.xz",
+      "wanted": "libzip-1.11.4.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libzip",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.11.4-1",
+    "name": "libzip",
+    "release": "1",
+    "version": "1.11.4"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libzip.spec",
+    "gost12": "e6c32f1afd89d17b3655d623f6c5f058b17f550bb9d68329727bc2b29ea031b0",
+    "preprocessed_sha256": "3d3029eb715f5eab34cd998375ff74c09f0af0516678d7c8f5321d2af74afd74",
+    "sha256": "dc0e023c290dcfaddce6a9acb15fdb2ff0761dff76d2c344cb377f7cb6c1913f"
+  }
+}
